@@ -1,4 +1,5 @@
 ## Welcome to the SiKi wiki!
 
 
-
+## 1.Angry king bach!
+![angry kb](https://user-images.githubusercontent.com/46956680/51598342-51e83680-1f23-11e9-9713-e73036a40e6c.jpg)
