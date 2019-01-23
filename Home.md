@@ -7,3 +7,7 @@
 ## 2.Stunned king bach!
 
 ![stunned kb](https://user-images.githubusercontent.com/46956680/51598458-95db3b80-1f23-11e9-92ea-0efff335163c.jpg)
+
+## 3.Perplexed king bach!
+
+![perplexed kb](https://user-images.githubusercontent.com/46956680/51598713-1dc14580-1f24-11e9-83f5-e1561f79916b.jpg)
