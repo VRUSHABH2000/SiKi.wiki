@@ -11,3 +11,7 @@
 ## 3.Perplexed king bach!
 
 ![perplexed kb](https://user-images.githubusercontent.com/46956680/51598713-1dc14580-1f24-11e9-83f5-e1561f79916b.jpg)
+
+## 4.Naughty king bach!
+
+![naughty kb](https://user-images.githubusercontent.com/46956680/51598891-7b559200-1f24-11e9-8678-f6996f308a10.jpg)
